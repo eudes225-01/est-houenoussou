@@ -1,0 +1,38 @@
+/* Style du logo dans l'en-tête */
+.logo.png img {
+  width: 100px;
+  height: 100px;
+  margin-right: 15px;
+  border-radius: 50%;
+}
+
+/* Style du message principal */
+.hero h2 {
+  font-size: 48px; /* Plus grand qu'avant */
+  font-weight: bold;
+  animation: colorChange 6s infinite;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Animation des couleurs pour le message */
+@keyframes colorChange {
+  0% { color: white; }
+  25% { color: #00ff88; }
+  50% { color: #ffcc00; }
+  75% { color: #ff66cc; }
+  100% { color: white; }
+}
+
+/* Animation du paragraphe */
+.hero p {
+  font-size: 24px;
+  color: white;
+  animation: fadeSlide 4s ease-in-out infinite alternate;
+  margin-top: 10px;
+}
+
+/* Animation douce du paragraphe */
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

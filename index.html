@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ets HOUENOUSSOU</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: green;
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-title img {
+      width: 50px;
+      height: 50px;
+      margin-right: 10px;
+      border-radius: 50%;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    nav a:hover {
+      color: yellow;
+      transform: scale(1.1);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('hero-bg.webp') no-repeat center center/cover;
+      color: white;
+    }
+
+    .jus-section {
+      background-color: #d0f0c0;
+      padding: 40px 20px;
+    }
+
+    .jus {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+
+    .jus-card {
+      width: 250px;
+      background: white;
+      margin: 15px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .jus-card:hover {
+      transform: scale(1.05);
+    }
+
+    .jus-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .jus-card h3 {
+      margin: 10px;
+      font-size: 18px;
+    }
+
+    .jus-card p {
+      margin: 0 10px 10px;
+      font-size: 14px;
+    }
+
+    .commander-btn {
+      display: block;
+      width: 80%;
+      margin: 10px auto 20px;
+      padding: 10px;
+      background-color: green;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .commander-btn:hover {
+      background-color: darkgreen;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-left, .footer-right {
+      margin: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .footer-left a, .footer-right a {
+      color: white;
+      margin-right: 15px;
+      font-size: 16px;
+      text-decoration: none;
+    }
+
+    .footer-left a:hover, .footer-right a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-left i, .footer-right i {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-title">
+    <img src="logo.png" alt="Logo">
+    <h1>Ets HOUENOUSSOU</h1>
+  </div>
+  <nav>
+    <a href="#nos-jus">Nos Jus</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Bienvenue chez Ets HOUENOUSSOU</h2>
+  <p>Des jus 100% naturels, délicieux et sains !</p>
+</section>
+
+<section class="jus-section" id="nos-jus">
+  <h2 style="text-align:center">Nos Jus</h2>
+  <div class="jus">
+    <div class="jus-card">
+      <img src="bissap.JPG" alt="Jus de Bissap">
+      <h3>Jus de Bissap</h3>
+      <p>33cl : 700F | 50cl : 1000F</p>
+      <a href="https://wa.me/22963690130" class="commander-btn">Commander</a>
+    </div>
+    <div class="jus-card">
+      <img src="baobab.JPG" alt="Jus de Baobab">
+      <h3>Jus de Baobab</h3>
+      <p>33cl : 700F | 50cl : 1000F</p>
+      <a href="https://wa.me/22963690130" class="commander-btn">Commander</a>
+    </div>
+    <div class="jus-card">
+      <img src="orange.JPG" alt="Jus d'Orange">
+      <h3>Ananas et gingembre</h3>
+      <p>33cl : 700F | 50cl : 1000F</p>
+      <a href="https://wa.me/22963690130" class="commander-btn">Commander</a>
+    </div>
+    <div class="jus-card">
+      <img src="menthe.JPG" alt="Jus à la Menthe">
+      <h3>Jus à la Menthe</h3>
+      <p>33cl : 700F | 50cl : 1000F</p>
+      <a href="https://wa.me/22963690130" class="commander-btn">Commander</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-left">
+    <a href="https://www.facebook.com/eudes.avgm" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+    <a href="https://wa.me/2290159293484" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+  </div>
+  <div class="footer-right">
+    <i class="fas fa-envelope"></i> jeaneudesavocegamou@gmail.com
+  </div>
+</footer>
+
+<script>
+  // Exemple d’animation simple au chargement
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll('.jus');
+    cards.forEach((card, i) => {
+      setTimeout(() => {
+        card.style.opacity = 0;
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'all 0.5s ease-out';
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }, i * 200);
+    });
+  });
+</script>
+
+</body>
+</html>
